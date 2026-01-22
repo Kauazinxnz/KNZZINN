@@ -1,2 +1,25 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# KNZZIN Theme
+
+Tema personalizado para **BetterDiscord**, baseado no ClearVision, mas totalmente editado para mostrar **KNZZIN** como nome e **KAUAZIN_ZNXX** como autor.
+
+## 📌 Informações
+- **Nome:** KNZZIN Theme
+- **Autor:** KAUAZIN_ZNXX
+- **Versão:** 1.2
+- **Compatibilidade:** BetterDiscord
+
+## 🚀 Como usar
+1. Baixe o arquivo `KNZZIN.theme.css` ou use os links hospedados no GitHub Pages.
+2. Coloque o arquivo na pasta de temas do BetterDiscord:
+   - Discord → Configurações → BetterDiscord → Temas → Abrir Pasta de Temas.
+3. Ative o tema nas configurações do BetterDiscord.
+
+## 🌐 Links diretos (GitHub Pages)
+- [main.css](https://SEU-USUARIO.github.io/KNZZIN/main.css)  
+- [betterdiscord.css](https://SEU-USUARIO.github.io/KNZZIN/betterdiscord.css)
+
+> Substitua **SEU-USUARIO** pelo seu nome de usuário do GitHub.
+
+## ✨ Créditos
+- Baseado no projeto ClearVision.
+- Adaptado e personalizado por **KAUAZIN_ZNXX**.
