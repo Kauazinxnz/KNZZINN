@@ -1,0 +1,39 @@
+/*! KNZZIN - BetterDiscord Addon v1.2 by KAUAZIN_ZNXX */
+@keyframes cv-channel-select { from { right:100% } to { right:0 } }
+@keyframes cv-card-loading { 0% { opacity:.66 } 50% { opacity:.33 } 100% { opacity:.66 } }
+
+._2debea61131de3de-info::after {
+  content:"KAUAZIN_ZNXX" " " "1.2";
+  color:var(--text-muted);
+  font-size:12px;
+  line-height:1.3333333333;
+  font-weight:400;
+  font-family:var(--font-primary)
+}
+
+:is(.theme-dark,.theme-light):not(.platform-osx) .c38106a3f0c3ca76-leading::before {
+  content:"KAUAZIN_ZNXX";
+  position:static;
+  margin-left:10px;
+  font-size:16px;
+  font-weight:600;
+  color:var(--text-default);
+  order:2;
+  filter:drop-shadow(0 0 5px var(--hsl-main-color))
+}
+
+:is(.theme-dark,.theme-light):not(.platform-osx) .c38106a3f0c3ca76-leading::after {
+  content:"1.2";
+  position:static;
+  margin-top:-5px;
+  margin-left:5px;
+  font-family:var(--code-font);
+  font-size:11px;
+  font-weight:600;
+  color:var(--text-muted);
+  order:3
+}
+
+/*! KNZZIN - BetterDiscord Addon v1.2 by KAUAZIN_ZNXX */
+._201d5e8a3c09670a-button { border-radius:4px }
+/* … restante do CSS continua igual … */
